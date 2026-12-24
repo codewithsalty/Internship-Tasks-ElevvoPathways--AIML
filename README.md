@@ -1,10 +1,10 @@
-<p align="center"><img src="assets/readme/hero.svg" width="100%" alt="Elevvo ML Lab: four machine learning apps from one internship"/></p>
+<p align="center"><a href="https://students-score-predictor.streamlit.app"><img src="assets/readme/hero.svg" width="100%" alt="Elevvo ML Lab: four machine learning apps from one internship"/></a></p>
 
-<p align="center"><img src="assets/readme/stats.svg" width="100%" alt="Task 1 R2 0.989, Task 2 four segments, Task 4 two models, Task 7 five models"/></p>
+<p align="center"><a href="https://students-score-predictor.streamlit.app"><img src="assets/readme/stats.svg" width="100%" alt="Task 1 R2 0.989, Task 2 four segments, Task 4 two models, Task 7 five models"/></a></p>
 
 <br/>
 
-<h3><img src="assets/readme/s-apps.svg" width="100%" alt="The apps"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-apps.svg" width="100%" alt="The apps"/></a></h3>
 
 I built these during my AI/ML internship at Elevvo Pathways. Each task has a notebook, trained models and a Streamlit app that takes single inputs or a CSV.
 
@@ -17,7 +17,7 @@ I built these during my AI/ML internship at Elevvo Pathways. Each task has a not
 
 <br/>
 
-<h3><img src="assets/readme/s-results.svg" width="100%" alt="Results"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-results.svg" width="100%" alt="Results"/></a></h3>
 
 | Task | Metric | Score | Read it with care |
 |---|---|---:|---|
@@ -28,13 +28,13 @@ I built these during my AI/ML internship at Elevvo Pathways. Each task has a not
 
 <br/>
 
-<h3><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-stack.svg" width="100%" alt="Tech stack"/></a></h3>
 
-<p align="center"><img src="assets/readme/stack.svg" width="100%" alt="Python 3.10, scikit-learn, Pandas, NumPy, XGBoost, LightGBM, Plotly, Streamlit"/></p>
+<p align="center"><a href="#readme"><img src="assets/readme/stack.svg" width="100%" alt="Python 3.10, scikit-learn, Pandas, NumPy, XGBoost, LightGBM, Plotly, Streamlit"/></a></p>
 
 <br/>
 
-<h3><img src="assets/readme/s-start.svg" width="100%" alt="Quick start"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-start.svg" width="100%" alt="Quick start"/></a></h3>
 
 Use Python 3.10, because the saved models depend on the pinned package versions.
 
@@ -49,7 +49,7 @@ Swap the folder name to run another task.
 
 <br/>
 
-<h3><img src="assets/readme/s-notes.svg" width="100%" alt="Engineering notes"/></h3>
+<h3><a href="#readme"><img src="assets/readme/s-notes.svg" width="100%" alt="Engineering notes"/></a></h3>
 
 | Problem | Fix |
 |---|---|
@@ -60,7 +60,7 @@ Swap the folder name to run another task.
 
 <br/>
 
-<p align="center"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></p>
+<p align="center"><a href="https://github.com/codewithsalty"><img src="assets/readme/footer.svg" width="100%" alt="Built by Salman Khan"/></a></p>
 
 <p align="center">
   <a href="https://github.com/codewithsalty">GitHub</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/s4lmankhan">LinkedIn</a> &nbsp;·&nbsp; <a href="https://salman-khan.dev">Portfolio</a> &nbsp;·&nbsp; <a href="mailto:codewithsalty@gmail.com">Email</a>
